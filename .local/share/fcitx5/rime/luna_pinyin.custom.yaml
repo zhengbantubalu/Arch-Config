@@ -1,0 +1,13 @@
+patch:
+  punctuator/import_preset: default
+  reverse_lookup:
+  schema/dependencies:
+  schema/name: "明月拼音"
+  switches:
+    - name: ascii_mode
+      reset: 0
+      states: ["中", "英"]
+    - name: full_shape
+      states: ["半", "全"]
+    - name: simplification
+      states: ["繁", "简"]
