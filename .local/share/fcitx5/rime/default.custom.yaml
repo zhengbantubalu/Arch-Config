@@ -10,6 +10,7 @@ patch:
     - schema: luna_pinyin
   switcher/caption: "Rime 设置"
   switcher/hotkeys:
+    - "Control+Alt+grave"
   switcher/option_list_separator: "/"
   punctuator/half_shape:
     "!": "！"
