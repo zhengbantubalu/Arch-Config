@@ -1,5 +1,7 @@
 {
     "editor.fontSize": 20,
     "editor.formatOnSave": true,
-    "editor.fontFamily": "'Ubuntu Mono'"
+    "editor.fontFamily": "'Ubuntu Mono'",
+    "chat.disableAIFeatures": true,
+    "explorer.confirmDelete": false,
 }
