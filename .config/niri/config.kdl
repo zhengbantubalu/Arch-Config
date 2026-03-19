@@ -114,6 +114,18 @@ output "HDMI-A-2" {
     position x=0 y=0
 }
 
+output "eDP-1" {
+    mode "2560x1600@165.004"
+    scale 1.5
+    transform "normal"
+}
+
+output "DP-2" {
+    mode "2560x1600@143.998"
+    scale 1.5
+    transform "normal"
+}
+
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
 // https://yalter.github.io/niri/Configuration:-Layout
