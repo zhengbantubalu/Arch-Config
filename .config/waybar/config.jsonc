@@ -16,6 +16,7 @@
     ],
     "modules-right": [
         "tray",
+        "backlight",
         "pulseaudio",
         "network"
     ],
@@ -129,15 +130,7 @@
         // "device": "acpi_video1",
         "format": "{percent}% {icon}",
         "format-icons": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            ""
         ]
     },
     "battery": {
