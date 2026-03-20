@@ -7,4 +7,5 @@ window {
 
 configuration {
     modes: "drun,ssh";
+    font: "Ubuntu Mono 12";
 }
