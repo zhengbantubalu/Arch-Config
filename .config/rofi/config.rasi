@@ -1,0 +1,11 @@
+@theme "/usr/share/rofi/themes/material.rasi"
+
+window {
+    height: 25em;
+    width: 20em;
+}
+
+configuration {
+    modes: "drun,ssh";
+    font: "Ubuntu Mono 12";
+}

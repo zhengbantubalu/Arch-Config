@@ -5,9 +5,13 @@
 !/.dmrc
 !/.gitconfig
 !/.gitignore
+!/.nanorc
+!/.zshrc
 
 !/.config/
 /.config/*
+
+!/.config/konsolerc
 
 !/.config/Code\ -\ OSS/
 /.config/Code\ -\ OSS/*
@@ -44,10 +48,25 @@
 
 !/.config/gtk-3.0/settings.ini
 
+!/.config/hypr/
+/.config/hypr/*
+
+!/.config/hypr/hyprland.conf
+
+!/.config/menus/
+/.config/menus/*
+
+!/.config/menus/applications.menu
+
 !/.config/niri/
 /.config/niri/*
 
 !/.config/niri/config.kdl
+
+!/.config/rofi/
+/.config/rofi/*
+
+!/.config/rofi/config.rasi
 
 !/.config/waybar/
 /.config/waybar/*
@@ -69,3 +88,8 @@
 
 !/.local/share/fcitx5/rime/default.custom.yaml
 !/.local/share/fcitx5/rime/luna_pinyin.custom.yaml
+
+!/.local/share/konsole/
+/.local/share/konsole/*
+
+!/.local/share/konsole/k.profile
