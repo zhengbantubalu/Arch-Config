@@ -6,6 +6,6 @@ window {
 }
 
 configuration {
-    modes: "drun,ssh";
+    modes: "ssh,drun";
     font: "Ubuntu Mono 12";
 }
