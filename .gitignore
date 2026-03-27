@@ -34,15 +34,15 @@
 
 !/.config/fontconfig/fonts.conf
 
-!/.config/fuzzel/
-/.config/fuzzel/*
-
-!/.config/fuzzel/fuzzel.ini
-
 !/.config/niri/
 /.config/niri/*
 
 !/.config/niri/config.kdl
+
+!/.config/rofi/
+/.config/rofi/*
+
+!/.config/rofi/config.rasi
 
 !/.config/waybar/
 /.config/waybar/*
