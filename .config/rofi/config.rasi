@@ -1,8 +1,43 @@
 @theme "/usr/share/rofi/themes/material.rasi"
 
+* {
+    base03: transparent;
+    base0D: #4779c3;
+    base10: #7fc8ff;
+}
+
 window {
-    height: 25em;
+    height: 30em;
     width: 20em;
+    background-color: #101010cc;
+}
+
+mainbox {
+    spacing: 20px;
+    border: 3px;
+    border-color: @base10;
+}
+
+inputbar {
+    padding: 5px 30px;
+}
+
+prompt {
+    text-color: @base10;
+}
+
+textbox-prompt-colon {
+    text-color: @base10;
+}
+
+mode-switcher {
+    border: 0;
+    margin: 0 30px;
+}
+
+listview {
+    scrollbar: false;
+    margin: 0 30px;
 }
 
 configuration {
