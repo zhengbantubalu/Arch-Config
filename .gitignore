@@ -6,7 +6,6 @@
 !/.gitconfig
 !/.gitignore
 !/.nanorc
-!/.zshrc
 
 !/.config/
 /.config/*
