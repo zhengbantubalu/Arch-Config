@@ -6,7 +6,6 @@
 !/.gitconfig
 !/.gitignore
 !/.nanorc
-!/.zshrc
 
 !/.config/
 /.config/*
@@ -38,15 +37,10 @@
 
 !/.config/fontconfig/fonts.conf
 
-!/.config/fuzzel/
-/.config/fuzzel/*
+!/.config/ghostty/
+/.config/ghostty/*
 
-!/.config/fuzzel/fuzzel.ini
-
-!/.config/gtk-3.0/
-/.config/gtk-3.0/*
-
-!/.config/gtk-3.0/settings.ini
+!/.config/ghostty/config.ghostty
 
 !/.config/hypr/
 /.config/hypr/*
