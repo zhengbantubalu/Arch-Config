@@ -6,9 +6,6 @@
 environment {
     LANG "zh_CN.UTF-8"
     TERMINAL "ghostty"
-    QT_IM_MODULES "wayland;fcitx"
-    QT_IM_MODULE "fcitx"
-    XMODIFIERS "@im=fcitx"
 }
 
 // Input device configuration.
