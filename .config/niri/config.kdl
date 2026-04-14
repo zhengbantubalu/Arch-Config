@@ -27,7 +27,7 @@ input {
         }
 
         // Enable numlock on startup, omitting this setting disables it.
-        numlock
+        // numlock
     }
 
     // Next sections include libinput settings.
@@ -386,7 +386,7 @@ binds {
     Mod+D hotkey-overlay-title="Run an Application: rofi" { spawn-sh "LANG=C.UTF-8 rofi -show drun"; }
     Mod+S hotkey-overlay-title="Establish an SSH Connection: rofi" { spawn-sh "LANG=C.UTF-8 rofi -show ssh"; }
     Mod+E hotkey-overlay-title="Browse and manage files: dolphin" { spawn "dolphin"; }
-    // Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
+    Mod+Alt+L hotkey-overlay-title="Lock the Screen: hyprlock" { spawn "hyprlock"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.
